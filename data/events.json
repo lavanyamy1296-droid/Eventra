@@ -1,0 +1,89 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Design Futures Summit",
+      "category": "Technology",
+      "date": "2027-01-18",
+      "time": "10:00 AM",
+      "venue": "The Grand Forum, Bengaluru",
+      "price": 499,
+      "capacity": 180,
+      "booked": 124,
+      "image": "design",
+      "featured": true,
+      "description": "A full day of ideas, creative technology and conversations with the people shaping tomorrow."
+    },
+    {
+      "id": 2,
+      "title": "Indie Music Under Stars",
+      "category": "Music",
+      "date": "2027-01-22",
+      "time": "6:30 PM",
+      "venue": "Lakeside Amphitheatre, Bengaluru",
+      "price": 299,
+      "capacity": 250,
+      "booked": 191,
+      "image": "music",
+      "featured": true,
+      "description": "An open-air evening with emerging artists, acoustic sets and a beautiful sunset soundtrack."
+    },
+    {
+      "id": 3,
+      "title": "The Art of Slow Living",
+      "category": "Wellness",
+      "date": "2027-01-25",
+      "time": "8:00 AM",
+      "venue": "Greenhouse Studio, Bengaluru",
+      "price": 199,
+      "capacity": 80,
+      "booked": 43,
+      "image": "wellness",
+      "featured": false,
+      "description": "A gentle morning of mindful movement, journaling and practical ways to reset your routine."
+    },
+    {
+      "id": 4,
+      "title": "Startup Stories: Build & Scale",
+      "category": "Business",
+      "date": "2027-02-02",
+      "time": "11:00 AM",
+      "venue": "Launchpad Works, Bengaluru",
+      "price": 599,
+      "capacity": 140,
+      "booked": 98,
+      "image": "business",
+      "featured": false,
+      "description": "Honest founder stories and useful lessons on turning a small idea into a sustainable business."
+    },
+    {
+      "id": 5,
+      "title": "Weekend Clay Workshop",
+      "category": "Workshop",
+      "date": "2027-02-07",
+      "time": "2:00 PM",
+      "venue": "Studio Terra, Bengaluru",
+      "price": 349,
+      "capacity": 36,
+      "booked": 21,
+      "image": "workshop",
+      "featured": true,
+      "description": "Get your hands messy and make a small ceramic piece to take home. All materials included."
+    },
+    {
+      "id": 6,
+      "title": "Street Food Social",
+      "category": "Food",
+      "date": "2027-02-12",
+      "time": "5:00 PM",
+      "venue": "Urban Courtyard, Bengaluru",
+      "price": 149,
+      "capacity": 300,
+      "booked": 167,
+      "image": "food",
+      "featured": false,
+      "description": "A lively tasting trail featuring local favourites, new flavours and independent food makers."
+    }
+  ],
+  "bookings": []
+}

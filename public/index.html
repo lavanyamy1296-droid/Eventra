@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eventra — Find your next moment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="shell">
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">e</span> eventra<span class="brand-dot">.</span></a>
+  <nav><a class="active" href="#explore">Explore</a><a href="#how">How it works</a><a href="#bookings">My tickets</a></nav>
+  <button class="btn btn-dark" id="hostBtn">＋ Host an event</button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> MAKE ROOM FOR SOMETHING NEW</div>
+    <h1>Find your next<br><em>great moment.</em></h1>
+    <p>Discover experiences worth stepping out for. From creative workshops to nights you'll talk about later.</p>
+    <a class="btn btn-primary" href="#explore">Explore events <span>↗</span></a>
+    <div class="hero-note"><div class="avatars"><b>J</b><b>M</b><b>A</b><b>+</b></div><span><strong>2,400+</strong> moments booked this month</span></div>
+  </div>
+  <div class="hero-art">
+    <div class="hero-card card-back"><span>LIVE EXPERIENCES</span><b>Make it<br>memorable.</b><small>01 / 06</small></div>
+    <div class="hero-photo"><div class="photo-overlay"></div><span class="photo-label">THE CITY IS YOURS</span><div class="photo-bottom"><b>Good things<br>happen offline.</b><span>✳</span></div></div>
+    <div class="floating-ticket"><span class="ticket-icon">✦</span><div><b>Your next story</b><small>is one event away</small></div><span class="ticket-arrow">↗</span></div>
+    <div class="scribble">✳</div>
+  </div>
+</section>
+<section class="stats-strip" id="stats">
+  <div><strong id="statEvents">06</strong><span>Curated events</span></div><i></i>
+  <div><strong id="statBookings">00</strong><span>Bookings made</span></div><i></i>
+  <div><strong id="statAttendees">00</strong><span>Happy attendees</span></div><i></i>
+  <div class="stats-caption">Little plans.<br><b>Big memories.</b></div>
+</section>
+<section class="events-section" id="explore">
+  <div class="section-head"><div><div class="eyebrow">YOUR CITY, YOUR CALL</div><h2>Explore <em>what's on.</em></h2></div><span class="section-side">A good time is closer than you think.</span></div>
+  <div class="toolbar"><div class="chips" id="categories"><button class="chip active" data-category="All">All events</button><button class="chip" data-category="Technology">Technology</button><button class="chip" data-category="Music">Music</button><button class="chip" data-category="Wellness">Wellness</button><button class="chip" data-category="Business">Business</button><button class="chip" data-category="Workshop">Workshop</button><button class="chip" data-category="Food">Food</button></div>
+  <label class="search"><span>⌕</span><input id="searchInput" placeholder="Find your vibe..." aria-label="Search events"></label></div>
+  <div class="featured-row"><span><b>✦</b> HANDPICKED FOR YOU</span><span id="resultCount">6 experiences</span></div>
+  <div class="event-grid" id="eventGrid"><div class="loading">Finding good things...</div></div>
+</section>
+<section class="host-banner" id="how"><div class="host-star">✳</div><div><span class="eyebrow">HAVE SOMETHING IN MIND?</span><h2>Your idea deserves<br>an <em>audience.</em></h2></div><p>Bring people together around what you love. Create an event and let the right crowd find you.</p><button class="btn btn-light" id="hostBtn2">Start hosting ↗</button></section>
+<section class="bookings-section" id="bookings"><div class="section-head"><div><div class="eyebrow">ALL YOUR PLANS, IN ONE PLACE</div><h2>Your <em>tickets.</em></h2></div><span class="section-side">Your next favourite memory is on this list.</span></div><div id="bookingList" class="booking-list"><p class="empty">No tickets yet. Find an event and make a plan.</p></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">e</span> eventra<span class="brand-dot">.</span></a><span>Find your people. Find your moment.</span><span>© 2026 Eventra</span></footer>
+</div>
+<div class="modal hidden" id="bookingModal"><div class="modal-card"><button class="close" data-close>×</button><div class="modal-kicker">SAVE YOUR SPOT</div><h2>Make it <em>happen.</em></h2><p id="bookingEventName" class="modal-sub"></p><form id="bookingForm"><input type="hidden" id="bookingEventId"><label>Your name<input id="guestName" required placeholder="e.g. Aanya Rao"></label><label>Email address<input id="guestEmail" type="email" required placeholder="you@example.com"></label><div class="form-row"><label>Tickets<select id="ticketQty"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label><div class="total-box"><small>TOTAL</small><strong id="bookingTotal">₹0</strong></div></div><button class="btn btn-primary full" type="submit">Confirm booking ↗</button><p class="fineprint">Demo project · No real payment will be collected.</p></form></div></div>
+<div class="modal hidden" id="hostModal"><div class="modal-card"><button class="close" data-close>×</button><div class="modal-kicker">BRING PEOPLE TOGETHER</div><h2>Host something <em>great.</em></h2><form id="hostForm"><label>Event name<input id="hostTitle" required placeholder="Give your event a name"></label><div class="form-row"><label>Category<select id="hostCategory"><option>Technology</option><option>Music</option><option>Wellness</option><option>Business</option><option>Workshop</option><option>Food</option></select></label><label>Date<input id="hostDate" type="date" required></label></div><label>Venue<input id="hostVenue" placeholder="Where is it happening?"></label><div class="form-row"><label>Ticket price (₹)<input id="hostPrice" type="number" min="0" value="0"></label><label>Capacity<input id="hostCapacity" type="number" min="1" value="50"></label></div><label>Short description<textarea id="hostDescription" rows="3" placeholder="Tell people what makes it special"></textarea></label><button class="btn btn-primary full" type="submit">Publish event ↗</button></form></div></div>
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body></html>
